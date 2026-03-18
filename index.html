@@ -297,6 +297,7 @@ body{background:var(--bg);font-family:'Nunito',sans-serif;color:var(--text);heig
     <div class="char-card" onclick="selectChar(2,'Джуніор')"><div class="char-av">💛</div><div class="char-name">Джуніор</div></div>
     <div class="char-card" onclick="selectChar(3,'Філ')"><div class="char-av">💚</div><div class="char-name">Філ</div></div>
     <div class="char-card" onclick="selectChar(4,'Мілка')"><div class="char-av">💙</div><div class="char-name">Мілка</div></div>
+    <div class="char-card" onclick="selectChar(5,'Барк')"><div class="char-av">💜</div><div class="char-name">Барк</div></div>
   </div>
   <button class="btn btn-gold" id="startBtn" onclick="startGame()" style="opacity:.35;pointer-events:none;margin-top:4px">ВПЕРЕД! 🚀</button>
 </div>
@@ -398,8 +399,8 @@ body{background:var(--bg);font-family:'Nunito',sans-serif;color:var(--text);heig
 
 // ═══ STATE ═══
 let SC=-1, SN='', CL=0, PS={}, hintsUsed=0, startTime=0;
-const CE=['❤️','🧡','💛','💚','💙'];
-const CN=['Тіто','Смартік','Джуніор','Філ','Мілка'];
+const CE=['❤️','🧡','💛','💚','💙','💜'];
+const CN=['Тіто','Смартік','Джуніор','Філ','Мілка','Барк'];
 
 // ═══ GENERATE 100 LEVELS ═══
 // Types: sequence, code, count, keyhunt, pattern, symbol, emoji_pass, slider, toggle, math
